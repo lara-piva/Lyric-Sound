@@ -1,0 +1,188 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Spotify - Web Player Neon</title>
+    <link rel="stylesheet" href="26.css">
+    <!-- Link para carregar todos os ícones utilizados no projeto -->
+    <link rel="stylesheet" href="https://cloudflare.com">
+</head>
+
+<body>
+
+    <!-- BARRA SUPERIOR DE NAVEGAÇÃO -->
+    <header class="barra-topo">
+        <div class="logo-topo">
+            <i class="fab fa-spotify"></i>
+        </div>
+
+        <div class="busca-central">
+            <div><button class="home-btn">
+                    <i class="fas fa-home"></i>
+                    <a href="index.html" class="home">
+                        𖠿
+                    </a>
+                </button>
+            </div>
+            <div class="input-busca-container">
+                <i class="fas fa-search icone-busca"></i>
+                <input type="text" placeholder="O que você quer ouvir?">
+                <!-- Redirecionamento adicionado no ícone ao lado do input -->
+                <i class="fas fa-folder-open icone-navegar" onclick="window.location.href='outro-arquivo.html'"
+                    style="cursor: pointer;"></i>
+            </div>
+        </div>
+
+        <div class="acoes-usuario">
+            <button class="btn-premium">Ver planos Premium</button>
+            <button class="btn-instalar"><i class="far fa-arrow-alt-circle-down"></i> Instalar aplicativo</button>
+            <img class="img1" src="logoo.png">
+            <button class="notificacao-btn"><i class="far fa-bell"></i></button>
+            <div class="avatar-usuario"><i class="fas fa-user"></i><img class="avatar" src="me.jpg" alt="me"></div>
+        </div>
+    </header>
+
+    <div class="container-principal">
+        <!-- BARRA LATERAL COMPACTA (ÍCONES MANTIDOS) -->
+        <aside class="sidebar-compacta">
+            <button class="btn-lib" title="Sua Biblioteca"><i class="fas fa-layer-group"></i></button>
+            <button class="btn-lib" title="Criar Playlist"><i class="fas fa-plus"></i>✧﹒☁﹒✧</button>
+            <div class="separador-sidebar"></div>
+            <div class="playlist-icones-lista">
+                <img src="spt1.png" alt="Playlist">
+                <img src="25.jpg" alt="Playlist">
+                <img src="mar2.jpg" alt="Playlist">
+                <img src="gym.jpg" alt="Playlist">
+            </div>
+        </aside>
+
+        <!-- CONTEÚDO CENTRAL: LAYOUT DE PLAYLIST MODIFICADO -->
+        <main class="conteudo-principal">
+            <!-- Informações do topo da playlist com fundo gradiente azul -->
+            <div class="cabecalho-playlist">
+                <img src="25.jpg" alt="Capa Playlist" class="capa-principal-playlist">
+                <div class="info-playlist">
+                    <span class="tipo-playlist">Playlist pública</span>
+                    <h1 class="titulo-playlist">2026 🤷‍♂️</h1>
+                    <div class="metadados-playlist">
+                        <img src="25.jpg" alt="Avatar Criador" class="avatar-criador">
+                        <span class="criador-nome">Lara_piva</span> • 2 salvamentos • 134 músicas, cerca de 7h 30min
+                    </div>
+                </div>
+            </div>
+
+            <!-- Botões de ação principais (Play Verde, Random, Check, Download) -->
+            <div class="barra-acoes-playlist">
+                <div class="acoes-esquerda">
+                    <button class="btn-play-verde" id="btn-play-verde">
+                        <i class="fas fa-play"></i>
+                        <a href="index.html" class="home">
+                            ▶
+                        </a>
+                    </button>
+                    <button class="btn-acao-icone"><i class="fas fa-random"></i></button>
+                    <button class="btn-acao-icone ativo"><i class="fas fa-check-circle"></i></button>
+                    <button class="btn-acao-icone"><i class="far fa-arrow-alt-circle-down"></i></button>
+                    <button class="btn-acao-icone"><i class="fas fa-ellipsis-h"></i></button>
+                </div>
+                <div class="acoes-direita">
+                    <span class="texto-lista">Lista <i class="fas fa-list"></i></span>
+                </div>
+            </div>
+
+            <!-- Tabela estruturada para receber as linhas de faixas do Spotify -->
+            <div class="container-tabela">
+                <table class="tabela-musicas">
+                    <thead>
+                        <tr>
+                            <th class="col-num">#</th>
+                            <th class="col-titulo">Título</th>
+                            <th class="col-album">Álbum</th>
+                            <th class="col-data">Adicionada em</th>
+                            <th class="col-duracao"><i class="far fa-clock"></i></th>
+                        </tr>
+                    </thead>
+                    <tbody id="lista-faixas-tabela">
+                        <!-- As linhas de música serão geradas dinamicamente aqui pelo seu script.js -->
+                    </tbody>
+                </table>
+            </div>
+        </main>
+
+        <!-- NOVO PAINEL LATERAL DIREITO (AGORA TOCANDO / FILA) -->
+        <aside class="painel-lateral-direito">
+            <div class="topo-painel-direito">
+                <h3>Fila</h3>
+            </div>
+            <div class="card-agora-tocando">
+                <img src="mar2.jpg" alt="Capa Expandida" id="painel-direita-capa">
+                <div class="info-agora-tocando">
+                    <h2 id="painel-direita-titulo">Streets - Silhouette Remix</h2>
+                    <p id="painel-direita-artista">Doja Cat</p>
+                </div>
+            </div>
+            <div class="card-letra-previa">
+                <h4>Prévia da letra</h4>
+                <p>...</p>
+            </div>
+        </aside>
+    </div>
+
+    <!-- BARRA DO PLAYER (FOOTER MANTIDO COM SUPORTE ÀS NOVAS CLASSES) -->
+    <footer class="player-barra">
+        <div class="musica-atual">
+            <img src="mar2.jpg" alt="Capa" id="player-capa">
+            <div class="musica-info">
+                <h4 id="player-titulo">Streets - Silhouette Remix</h4>
+                <p id="player-artista">Doja Cat</p>
+            </div>
+            <i class="far fa-check-circle check-musica" id="icone-check"></i>
+        </div>
+
+        <div class="controles-player">
+            <div class="botoes-midia">
+                <button id="btn-random"><i class="fas fa-random"></i></button>
+                <button id="btn-anterior"><i class="fas fa-step-backward"></i></button>
+                <button class="play-principal" id="btn-play-principal">
+                    <i class="fas fa-play"></i>
+                    <a href="index.html" class="home">
+                        ▶
+                    </a>
+                </button>
+                <button id="btn-proximo"><i class="fas fa-step-forward"></i></button>
+                <button id="btn-repetir"><i class="fas fa-redo"></i></button>
+            </div>
+            <div class="barra-progresso-container">
+                <span id="tempo-atual">0:09</span>
+                <div class="barra-progresso">
+                    <div class="progresso-atual"></div>
+                </div>
+                <span id="tempo-total">4:02</span>
+            </div>
+        </div>
+
+        <div class="controles-volume">
+            <button class="btn-mini-player" title="Miniplayer"><i class="fas fa-play-circle"></i></button>
+            <button class="btn-letra" title="Letras"><i class="fas fa-microphone"></i></button>
+            <button class="btn-fila" title="Fila de reprodução"><i class="fas fa-bars"></i></button>
+            <button class="btn-dispositivo" title="Conectar a um dispositivo"><i class="fas fa-laptop"></i></button>
+            <i class="fas fa-volume-up" id="btn-volume"></i>
+            <div class="barra-volume">
+                <div class="volume-atual"></div>
+            </div>
+            <button class="btn-expandir" title="Tela cheia"><i class="fas fa-expand-alt"></i></button>
+        </div>
+
+        <!-- ELEMENTO DE ÁUDIO MANTIDO COM SUA TRILHA PADRÃO -->
+        <audio id="audio-player">
+            <source src="The Kid LAROI - NIGHTS LIKE THIS (Lyrics).mp3" type="audio/mpeg">
+            Seu navegador não suporta o elemento de áudio.
+        </audio>
+    </footer>
+
+    <script src="26.js"></script>
+</body>
+
+</html>

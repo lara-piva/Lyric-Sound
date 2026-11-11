@@ -1,0 +1,308 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: Arial, sans-serif;
+}
+
+body {
+    background-color: #0b0713;
+    color: #ffffff;
+    min-height: 100vh;
+    display: flex;
+    justify-content: center;
+    align-items: flex-start;
+    padding: 40px 20px;
+}
+
+.perfil-container {
+    width: 100%;
+    max-width: 900px;
+    background: #130f1e;
+    border-radius: 12px;
+    overflow: hidden;
+    box-shadow: 0 12px 32px rgba(0, 0, 0, 0.6);
+}
+
+.perfil-header {
+    background: linear-gradient(transparent, rgba(0, 0, 0, 0.4)), #241f31;
+    padding: 60px 40px;
+    display: flex;
+    align-items: center;
+    gap: 30px;
+    border-bottom: 1px solid #3d3550;
+}
+
+/* GESTÃO DO AVATAR E EFEITOS */
+.avatar-container {
+    position: relative;
+    width: 150px;
+    height: 150px;
+    border-radius: 50%;
+    cursor: pointer;
+    overflow: hidden;
+    box-shadow: 0 8px 24px rgba(0,0,0,0.5);
+    background-color: #535353;
+}
+
+.avatar-grande {
+    width: 100%;
+    height: 100%;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    font-size: 72px;
+    font-weight: bold;
+    color: #ffffff;
+    text-transform: uppercase;
+}
+
+#avatarImagem {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+    border-radius: 50%;
+    position: absolute;
+    top: 0;
+    left: 0;
+    z-index: 1;
+}
+
+.avatar-overlay {
+    position: absolute;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 100%;
+    background-color: rgba(0, 0, 0, 0.6);
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    font-size: 14px;
+    font-weight: bold;
+    color: #ffffff;
+    opacity: 0;
+    transition: opacity 0.2s;
+    border-radius: 50%;
+    z-index: 2;
+}
+
+.avatar-container:hover .avatar-overlay {
+    opacity: 1;
+}
+
+/* TEXTOS E INFORMAÇÕES */
+.perfil-info-texto {
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+}
+
+.subtitulo {
+    font-size: 12px;
+    font-weight: bold;
+    letter-spacing: 1px;
+    color: #b3b3b3;
+    margin-bottom: 5px;
+}
+
+.perfil-info-texto h1 {
+    font-size: 48px;
+    font-weight: 900;
+    margin-bottom: 10px;
+}
+
+.detalhes-conta {
+    font-size: 16px;
+    color: #b3b3b3;
+}
+
+.perfil-conteudo {
+    padding: 40px;
+}
+
+.perfil-conteudo h2 {
+    font-size: 22px;
+    margin-bottom: 20px;
+    color: #ffffff;
+}
+
+/* FORMULÁRIO */
+.card-dados {
+    background-color: #1c162a;
+    border-radius: 6px;
+    padding: 10px 20px 20px 20px;
+    margin-bottom: 40px;
+}
+
+.dado-linha {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 15px 0;
+    border-bottom: 1px solid #2d2440;
+}
+
+.dado-rotulo {
+    color: #b3b3b3;
+    font-size: 14px;
+    width: 30%;
+}
+
+.input-editavel {
+    width: 60%;
+    background-color: #2b233c;
+    border: 1px solid #473a63;
+    padding: 8px 12px;
+    border-radius: 4px;
+    color: #ffffff;
+    font-size: 14px;
+    outline: none;
+}
+
+.input-editavel:focus {
+    border-color: #00bfff;
+}
+
+.dado-valor.premium {
+    width: 60%;
+    color: #00bfff;
+    font-size: 14px;
+    font-weight: bold;
+}
+
+.btn-salvar {
+    margin-top: 15px;
+    background-color: #00bfff;
+    color: #000000;
+    font-weight: bold;
+    border: none;
+    padding: 10px 20px;
+    border-radius: 20px;
+    cursor: pointer;
+    float: right;
+    transition: transform 0.2s;
+}
+
+.btn-salvar:hover {
+    transform: scale(1.04);
+}
+
+/* GRID DE ARTISTAS */
+.artistas-secao {
+    margin-bottom: 40px;
+    clear: both;
+}
+
+.artistas-header {
+    display: flex;
+    justify-content: space-between;
+    align-items: flex-end;
+    margin-bottom: 20px;
+}
+
+.artistas-header h3 {
+    font-size: 22px;
+    font-weight: bold;
+}
+
+.visibilidade-sub {
+    font-size: 12px;
+    color: #b3b3b3;
+    margin-top: 4px;
+}
+
+.mostrar-tudo {
+    font-size: 12px;
+    font-weight: bold;
+    color: #b3b3b3;
+    cursor: pointer;
+}
+
+.mostrar-tudo:hover {
+    text-decoration: underline;
+}
+
+.artistas-grid {
+    display: grid;
+    grid-template-columns: repeat(5, 1fr);
+    gap: 16px;
+}
+
+/* SELETOR ATUALIZADO: Suporta divs e tags a simultaneamente */
+.artista-card {
+    background: #181225;
+    padding: 10px;
+    border-radius: 8px;
+    text-align: left;
+    transition: background 0.3s;
+    display: block;          /* Garante o comportamento de bloco para links */
+    text-decoration: none;   /* Remove o sublinhado do link */
+    color: inherit;          /* Mantém a cor original herdada do pai */
+}
+
+.artista-card:hover {
+    background: #251c39;
+}
+
+.artista-card img {
+    width: 100px;
+    height: 100px;
+    aspect-ratio: 1/1;
+    object-fit: cover;
+    border-radius: 50%;
+    margin-bottom: 14px;
+    box-shadow: 0 8px 16px rgba(0,0,0,0.4);
+}
+
+.artista-card h4 {
+    font-size: 14px;
+    font-weight: bold;
+    color: #ffffff;
+    white-space: nowrap;
+    overflow: hidden;
+    text-overflow: ellipsis;
+    margin-bottom: 4px;
+}
+
+.artista-card p {
+    font-size: 12px;
+    color: #b3b3b3;
+}
+
+/* RODAPÉ E BOTÕES */
+.botoes-container {
+    display: flex;
+    gap: 15px;
+    border-top: 1px solid #2d2440;
+    padding-top: 30px;
+}
+
+button {
+    padding: 12px 24px;
+    font-size: 14px;
+    font-weight: bold;
+    border-radius: 25px;
+    cursor: pointer;
+    border: none;
+    transition: transform 0.2s, filter 0.2s;
+}
+
+button:hover {
+    transform: scale(1.03);
+}
+
+.btn-secundario {
+    background-color: #ffffff;
+    color: #000000;
+}
+
+.btn-perigo {
+    background-color: transparent;
+    color: #ff5c5c;
+    border: 1px solid #ff5c5c;
+}
+
+.btn-perigo:hover {
+    background-color: rgba(255, 92, 92, 0.1);
+}

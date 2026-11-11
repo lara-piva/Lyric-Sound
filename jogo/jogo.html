@@ -1,0 +1,39 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Super Mario - Cinematic Realism Sim</title>
+    <link rel="stylesheet" href="jogo.css">
+</head>
+<body>
+
+<div class="arcade-wrapper">
+    <div class="mario-ui">
+        <div class="ui-block">
+            <p>Massa / Score</p>
+            <span id="score-display">000000</span>
+        </div>
+        <div class="ui-block">
+            <p>Núcleos de Energia</p>
+            <span id="coin-display">00</span>
+        </div>
+        <div class="ui-block">
+            <p>Estabilidade de Vidas</p>
+            <span id="lives-display">03</span>
+        </div>
+    </div>
+
+    <div class="canvas-container">
+        <!-- Resolução nativa em Alta Definição 16:9 -->
+        <canvas id="marioCanvas" width="640" height="360"></canvas>
+    </div>
+
+    <div class="footer-controls">
+        [A / D] ou [Seta Esquerda / Direita] - Controle Vetorial | [W / Espaço] - Propulsão de Salto
+    </div>
+</div>
+
+<script src="jogo.js"></script>
+</body>
+</html>
