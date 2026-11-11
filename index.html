@@ -4,120 +4,134 @@
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>Lyric Sound</title>
+    <!-- Favicon Dinâmico -->
+    <link id="favicon" rel="icon" type="image/svg+xml" href="">
+    <!-- Folha de Estilo Customizada -->
     <link rel="stylesheet" href="style.css">
+    <!-- Font Awesome para os Ícones -->
     <link rel="stylesheet" href="https://cloudflare.com">
-    <link id="favicon" rel="icon" type="image/svg+xml">
 </head>
 <body>
 
-    <!-- Barra Superior Idêntica à Imagem -->
+    <!-- BARRA SUPERIOR (HEADER) -->
     <header class="barra-topo">
         <div class="busca-central">
-            <button class="home-btn" aria-label="Home" onclick="window.location.reload();">
-                <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="#00d2ff" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
-                    <path d="m3 9 9-7 9 7v11a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2z"/>
-                    <polyline points="9 22 9 12 15 12 15 22"/>
-                </svg>
+            <button class="home-btn" title="Início">
+                <i class="fas fa-home"></i>
             </button>
             <div class="input-busca-container">
-                <svg class="icone-busca" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="#8f9cae" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
-                    <circle cx="11" cy="11" r="8"></circle>
-                    <line x1="21" y1="21" x2="16.65" y2="16.65"></line>
-                </svg>
+                <i class="fas fa-search icone-busca"></i>
                 <input type="text" placeholder="O que você quer ouvir?">
             </div>
         </div>
 
         <div class="acoes-usuario">
             <button class="btn-premium">Ver planos Premium</button>
-            <span class="btn-instalar">Instalar aplicativo </span>
-            <img src="logoo.png" width="150" height="50">
-            <div class="avatar-usuario" onclick="window.location.href='perfil.html';" style="cursor: pointer;">
-                <img src="me.jpg" alt="Foto de Perfil" class="avatar-img-top">
+            <span class="btn-instalar"><i class="far fa-arrow-alt-circle-down"></i> Instalar aplicativo</span>
+            <div class="avatar-usuario">
+                <img src="images/perfil.png" alt="Foto de Perfil" class="avatar-img-top" onerror="this.src='https://picsum.photos'">
             </div>
         </div>
     </header>
 
-    <!-- Corpo Principal do App -->
+    <!-- CORPO PRINCIPAL DO APP -->
     <div class="container-principal">
-        <!-- Barra Lateral Compacta -->
+        
+        <!-- BARRA LATERAL COMPACTA -->
         <aside class="sidebar-compacta">
-            <button class="btn-lib" aria-label="Biblioteca">
-                <i class="fas fa-layer-group"></i>
+            <button class="btn-lib" title="Sua Biblioteca">
+                <i class="fas fa-book-open"></i>
             </button>
             <div class="separador-sidebar"></div>
             <div class="playlist-icones-lista">
-                <img src="spt1.png" alt="Playlist 1">
-                <img src="gym.jpg" alt="Playlist 2">
-                <img src="25.jpg" alt="Playlist 3">
+                <img src="images/afraid.png" alt="Playlist 1" title="Afraid" onerror="this.src='https://picsum.photos'">
+                <img src="images/vibes.png" alt="Playlist 2" title="Sleep" onerror="this.src='https://picsum.photos'">
+                <img src="images/gym.jpg" alt="Playlist 3" title="🔥" onerror="this.src='https://picsum.photos'">
             </div>
         </aside>
 
-        <!-- Área de Conteúdo Principal -->
+        <!-- ÁREA DE CONTEÚDO -->
         <main class="conteudo-principal">
-            <!-- Filtros Rápidos -->
-            <div class="filtros-rapidos">
-                <button class="filtro-item ativo">Tudo</button>
-                <button class="filtro-item">Música</button>
-                <button class="filtro-item">Podcasts</button>
-                <button class="filtro-item">Audiolivros</button>
-            </div>
+            
+            <!-- FILTROS RÁPIDOS -->
+            <section class="filtros-rapidos">
+                <span class="filtro-item ativo">Tudo</span>
+                <span class="filtro-item">Música</span>
+                <span class="filtro-item">Podcasts</span>
+                <span class="filtro-item">Audiolivros</span>
+            </section>
 
-            <!-- Grid de Atalhos Retangulares (Topo) -->
-            <div class="grid-atalhos" id="grid-atalhos">
-                <!-- Injetado Dinamicamente via JavaScript -->
-            </div>
+            <!-- GRID DE ATALHOS RETANGULARES (Playlists do Topo) -->
+            <section id="grid-atalhos" class="grid-atalhos">
+                <!-- Injetado dinamicamente pelo JavaScript -->
+            </section>
 
-            <!-- Seção de Músicas Abaixo -->
+            <!-- GRID DE CARDS QUADRADOS (Lançamentos de Baixo) -->
             <section class="secao-musicas">
                 <div class="titulo-secao">
                     <h2>Pré-salve os próximos lançamentos</h2>
                     <span class="mostrar-tudo">Mostrar tudo</span>
                 </div>
-                <div class="grid-cards" id="grid-lancamentos">
-                    <!-- Injetado Dinamicamente via JavaScript -->
+                <div id="grid-lancamentos" class="grid-cards">
+                    <!-- Injetado dinamicamente pelo JavaScript -->
                 </div>
             </section>
+
         </main>
     </div>
 
-    <!-- Barra do Player Inferior -->
+    <!-- BARRA DO PLAYER INFERIOR -->
     <footer class="player-barra">
+        
+        <!-- Elemento de áudio invisível controlado pelo JS -->
+        <audio id="audio-player"></audio>
+
+        <!-- Informações da Música Atual -->
         <div class="musica-atual">
-            <img src="https://picsum.photos" alt="Capa da Música Atual" id="player-capa">
+            <img id="player-capa" src="images/default-capa.png" alt="Capa da Música Atual" onerror="this.src='https://picsum.photos'">
             <div class="musica-info">
                 <h4 id="player-titulo">Selecione uma música</h4>
                 <p id="player-artista">Artista</p>
             </div>
-            <i class="fas fa-check-circle check-musica"></i>
+            <i class="fas fa-check-circle check-musica" title="Música verificada"></i>
         </div>
 
+        <!-- Controles de Mídia e Progresso -->
         <div class="controles-player">
             <div class="botoes-midia">
-                <button id="btn-anterior" aria-label="Anterior"><i class="fas fa-step-backward"></i></button>
-                <button class="play-principal" id="btn-play-principal" aria-label="Play"><i class="fas fa-play"></i></button>
-                <button id="btn-proximo" aria-label="Próximo"><i class="fas fa-step-forward"></i></button>
+                <button id="btn-aleatorio" title="Ordem aleatória"><i class="fas fa-random"></i></button>
+                <button id="btn-anterior" title="Anterior"><i class="fas fa-step-backward"></i></button>
+                <button id="btn-play-principal" class="play-principal" title="Reproduzir/Pausar">
+                    <i class="fas fa-play"></i>
+                </button>
+                <button id="btn-proximo" title="Próximo"><i class="fas fa-step-forward"></i></button>
+                <button id="btn-repetir" title="Repetir faixa"><i class="fas fa-redo"></i></button>
             </div>
+
             <div class="barra-progresso-container">
                 <span id="tempo-atual">0:00</span>
-                <div class="barra-progresso" id="barra-progresso-clique">
-                    <div class="progresso-atual" id="barra-progresso-preenchimento" style="width: 0%;"></div>
+                <div id="barra-progresso-clique" class="barra-progresso">
+                    <div id="barra-progresso-preenchimento" class="progresso-atual" style="width: 0%;"></div>
                 </div>
                 <span id="tempo-total">0:00</span>
             </div>
         </div>
 
+        <!-- Controles de Volume -->
         <div class="controles-volume">
-            <button id="btn-volume" aria-label="Volume"><i class="fas fa-volume-up"></i></button>
-            <div class="barra-volume" id="barra-volume-clique">
-                <div class="volume-atual" id="barra-volume-preenchimento" style="width: 50%;"></div>
+            <button title="Letras"><i class="fas fa-microphone"></i></button>
+            <button title="Fila de reprodução"><i class="fas fa-list"></i></button>
+            <button title="Conectar a um dispositivo"><i class="fas fa-laptop-house"></i></button>
+            <button id="btn-volume-icone" title="Volume">
+                <i id="btn-volume" class="fas fa-volume-up"></i>
+            </button>
+            <div id="barra-volume-clique" class="barra-volume">
+                <div id="barra-volume-preenchimento" class="volume-atual" style="width: 50%;"></div>
             </div>
         </div>
     </footer>
 
-    <!-- Tag do Elemento de Áudio Oculto -->
-    <audio id="audio-player"></audio>
-
+    <!-- Vínculo com o arquivo de Script JavaScript -->
     <script src="script.js"></script>
 </body>
 </html>
