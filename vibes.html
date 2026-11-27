@@ -10,35 +10,34 @@
 <body>
 
   <!-- BARRA SUPERIOR (HEADER) -->
- <header class="barra-topo">
-        <div class="busca-central">
-          <a href="index.html" class="home" title="Início"></a>
-            <button class="home-btn" title="Início">
-                <svg width="22" height="22" viewBox="0 0 24 24" fill="#6c46ed">
-                    <path d="M12.5 3.247a1 1 0 0 0-1 0L4 7.577V20h4.5v-6a1 1 0 0 1 1-1h5a1 1 0 0 1 1 1v6H20V7.577l-7.5-4.33zm-2-1.732a3 3 0 0 1 3 0l7.5 4.33a2 2 0 0 1 1 1.732V21a1 1 0 0 1-1 1h-6.5a1 1 0 0 1-1-1v-6h-3v6a1 1 0 0 1-1 1H3a1 1 0 0 1-1-1V7.577a2 2 0 0 1 1-1.732l7.5-4.33z"/>
+<header class="barra-topo">
+    <div class="busca-central">
+        
+        <a href="index.html" class="home-btn" title="Início">
+            <svg width="22" height="22" viewBox="0 0 24 24" fill="#6c46ed">
+                <path d="M12.5 3.247a1 1 0 0 0-1 0L4 7.577V20h4.5v-6a1 1 0 0 1 1-1h5a1 1 0 0 1 1 1v6H20V7.577l-7.5-4.33zm-2-1.732a3 3 0 0 1 3 0l7.5 4.33a2 2 0 0 1 1 1.732V21a1 1 0 0 1-1 1h-6.5a1 1 0 0 1-1-1v-6h-3v6a1 1 0 0 1-1 1H3a1 1 0 0 1-1-1V7.577a2 2 0 0 1 1-1.732l7.5-4.33z"/>
+            </svg>
+        </a>
+
+        <div class="input-busca-container">
+            <span class="icone-busca">
+                <svg viewBox="0 0 16 16" width="16" height="16" fill="currentColor">
+                    <path d="M7 1.75a5.25 5.25 0 1 0 0 10.5 5.25 5.25 0 0 0 0-10.5zM.25 7a6.75 6.75 0 1 1 12.096 4.12l3.184 3.185a.75.75 0 1 1-1.06 1.06L11.304 12.2A6.75 6.75 0 0 1 .25 7z"></path>
                 </svg>
-            </button>
-
-            <div class="input-busca-container">
-                <span class="icone-busca">
-                    <svg viewBox="0 0 16 16" width="16" height="16" fill="currentColor">
-                        <path
-                            d="M7 1.75a5.25 5.25 0 1 0 0 10.5 5.25 5.25 0 0 0 0-10.5zM.25 7a6.75 6.75 0 1 1 12.096 4.12l3.184 3.185a.75.75 0 1 1-1.06 1.06L11.304 12.2A6.75 6.75 0 0 1 .25 7z">
-                        </path>
-                    </svg>
-                </span>
-                <input type="text" placeholder="O que você quer ouvir?">
-            </div>
+            </span>
+            <input type="text" placeholder="O que você quer ouvir?">
         </div>
+    </div>
 
-        <div class="acoes-usuario">
-            <button class="btn-premium">Ver planos Premium</button>
-            <span class="btn-instalar">Instalar aplicativo</span>
-            <div class="avatar-usuario" onclick="window.location.href='perfil.html';" style="cursor: pointer;">
-                <img src="images/me.jpg" alt="Foto de Perfil" class="avatar-img-top">
-            </div>
+    <div class="acoes-usuario">
+        <button class="btn-premium">Ver planos Premium</button>
+        <span class="btn-instalar">Instalar aplicativo</span>
+        <div class="avatar-usuario" onclick="window.location.href='perfil.html';" style="cursor: pointer;">
+            <img src="images/me.jpg" alt="Foto de Perfil" class="avatar-img-top">
         </div>
-    </header>
+    </div>
+</header>
+
 
   <!-- CORPO PRINCIPAL DE 3 COLUNAS -->
   <div class="container-principal">
@@ -53,11 +52,19 @@
                 </svg>
             </button>
       <div class="separador-sidebar"></div>
-      <div class="playlist-icones-lista">
+     <div class="playlist-icones-lista" >
+        <div class="playlist-icones-lista" onclick="window.location.href='play.html';">
         <img src="images/spt1.png" alt="Playlist 1">
+        </div>
+        <div class="playlist-icones-lista" onclick="window.location.href='pagode.html';">
         <img src="images/pagode.png" alt="Playlist 2">
+        </div>
+        <div class="playlist-icones-lista" onclick="window.location.href='vibes.html';">
         <img src="images/mar2.jpg" alt="Playlist 3">
+        </div>
+        <div class="playlist-icones-lista" onclick="window.location.href='26.html';">
         <img src="images/25.jpg" alt="Playlist 4">
+        </div>
       </div>
     </aside>
 
@@ -71,7 +78,7 @@
           <div class="metadados-playlist">
             <img src="images/me.jpg" alt="Criador" class="avatar-criador">
             <span class="criador-nome">Lara_piva</span>
-            <span>• 35 músicas</span>
+            <span>• 29 músicas</span>
           </div>
         </div>
       </div>

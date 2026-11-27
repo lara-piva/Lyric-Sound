@@ -12,175 +12,259 @@
 
 <body>
 
-    <!-- BARRA SUPERIOR DE NAVEGAÇÃO -->
+  <!-- BARRA SUPERIOR (HEADER) -->
   <header class="barra-topo">
-        <div class="busca-central">
-            <button class="home-btn" title="Início">
-                <svg width="22" height="22" viewBox="0 0 24 24" fill="#6c46ed">
-                    <path d="M12.5 3.247a1 1 0 0 0-1 0L4 7.577V20h4.5v-6a1 1 0 0 1 1-1h5a1 1 0 0 1 1 1v6H20V7.577l-7.5-4.33zm-2-1.732a3 3 0 0 1 3 0l7.5 4.33a2 2 0 0 1 1 1.732V21a1 1 0 0 1-1 1h-6.5a1 1 0 0 1-1-1v-6h-3v6a1 1 0 0 1-1 1H3a1 1 0 0 1-1-1V7.577a2 2 0 0 1 1-1.732l7.5-4.33z"/>
-                </svg>
-            </button>
+    <div class="busca-central">
 
-            <div class="input-busca-container">
-                <span class="icone-busca">
-                    <svg viewBox="0 0 16 16" width="16" height="16" fill="currentColor">
-                        <path
-                            d="M7 1.75a5.25 5.25 0 1 0 0 10.5 5.25 5.25 0 0 0 0-10.5zM.25 7a6.75 6.75 0 1 1 12.096 4.12l3.184 3.185a.75.75 0 1 1-1.06 1.06L11.304 12.2A6.75 6.75 0 0 1 .25 7z">
-                        </path>
-                    </svg>
-                </span>
-                <input type="text" placeholder="O que você quer ouvir?">
-            </div>
-        </div>
+      <a href="index.html" class="home-btn" title="Início">
+        <svg width="22" height="22" viewBox="0 0 24 24" fill="#6c46ed">
+          <path
+            d="M12.5 3.247a1 1 0 0 0-1 0L4 7.577V20h4.5v-6a1 1 0 0 1 1-1h5a1 1 0 0 1 1 1v6H20V7.577l-7.5-4.33zm-2-1.732a3 3 0 0 1 3 0l7.5 4.33a2 2 0 0 1 1 1.732V21a1 1 0 0 1-1 1h-6.5a1 1 0 0 1-1-1v-6h-3v6a1 1 0 0 1-1 1H3a1 1 0 0 1-1-1V7.577a2 2 0 0 1 1-1.732l7.5-4.33z" />
+        </svg>
+      </a>
 
-        <div class="acoes-usuario">
-            <button class="btn-premium">Ver planos Premium</button>
-            <span class="btn-instalar">Instalar aplicativo</span>
-            <div class="avatar-usuario" onclick="window.location.href='perfil.html';" style="cursor: pointer;">
-                <img src="images/me.jpg" alt="Foto de Perfil" class="avatar-img-top">
-            </div>
-        </div>
-    </header>
-
-    <div class="container-principal">
-        <!-- BARRA LATERAL COMPACTA (ÍCONES MANTIDOS) -->
-        <aside class="sidebar-compacta">
-            <button class="btn-lib" title="Sua Biblioteca"><i class="fas fa-layer-group"></i></button>
-            <button class="btn-lib" title="Criar Playlist"><i class="fas fa-plus"></i>✧﹒☁﹒✧</button>
-            <div class="separador-sidebar"></div>
-            <div class="playlist-icones-lista">
-                <img src="spt1.png" alt="Playlist">
-                <img src="25.jpg" alt="Playlist">
-                <img src="mar2.jpg" alt="Playlist">
-                <img src="gym.jpg" alt="Playlist">
-            </div>
-        </aside>
-
-        <!-- CONTEÚDO CENTRAL: LAYOUT DE PLAYLIST MODIFICADO -->
-        <main class="conteudo-principal">
-            <!-- Informações do topo da playlist com fundo gradiente azul -->
-            <div class="cabecalho-playlist">
-                <img src="25.jpg" alt="Capa Playlist" class="capa-principal-playlist">
-                <div class="info-playlist">
-                    <span class="tipo-playlist">Playlist pública</span>
-                    <h1 class="titulo-playlist">2026 🤷‍♂️</h1>
-                    <div class="metadados-playlist">
-                        <img src="25.jpg" alt="Avatar Criador" class="avatar-criador">
-                        <span class="criador-nome">Lara_piva</span> • 2 salvamentos • 134 músicas, cerca de 7h 30min
-                    </div>
-                </div>
-            </div>
-
-            <!-- Botões de ação principais (Play Verde, Random, Check, Download) -->
-            <div class="barra-acoes-playlist">
-                <div class="acoes-esquerda">
-                    <button class="btn-play-verde" id="btn-play-verde">
-                        <i class="fas fa-play"></i>
-                        <a href="index.html" class="home">
-                            ▶
-                        </a>
-                    </button>
-                    <button class="btn-acao-icone"><i class="fas fa-random"></i></button>
-                    <button class="btn-acao-icone ativo"><i class="fas fa-check-circle"></i></button>
-                    <button class="btn-acao-icone"><i class="far fa-arrow-alt-circle-down"></i></button>
-                    <button class="btn-acao-icone"><i class="fas fa-ellipsis-h"></i></button>
-                </div>
-                <div class="acoes-direita">
-                    <span class="texto-lista">Lista <i class="fas fa-list"></i></span>
-                </div>
-            </div>
-
-            <!-- Tabela estruturada para receber as linhas de faixas do Spotify -->
-            <div class="container-tabela">
-                <table class="tabela-musicas">
-                    <thead>
-                        <tr>
-                            <th class="col-num">#</th>
-                            <th class="col-titulo">Título</th>
-                            <th class="col-album">Álbum</th>
-                            <th class="col-data">Adicionada em</th>
-                            <th class="col-duracao"><i class="far fa-clock"></i></th>
-                        </tr>
-                    </thead>
-                    <tbody id="lista-faixas-tabela">
-                        <!-- As linhas de música serão geradas dinamicamente aqui pelo seu script.js -->
-                    </tbody>
-                </table>
-            </div>
-        </main>
-
-        <!-- NOVO PAINEL LATERAL DIREITO (AGORA TOCANDO / FILA) -->
-        <aside class="painel-lateral-direito">
-            <div class="topo-painel-direito">
-                <h3>Fila</h3>
-            </div>
-            <div class="card-agora-tocando">
-                <img src="mar2.jpg" alt="Capa Expandida" id="painel-direita-capa">
-                <div class="info-agora-tocando">
-                    <h2 id="painel-direita-titulo">Streets - Silhouette Remix</h2>
-                    <p id="painel-direita-artista">Doja Cat</p>
-                </div>
-            </div>
-            <div class="card-letra-previa">
-                <h4>Prévia da letra</h4>
-                <p>...</p>
-            </div>
-        </aside>
+      <div class="input-busca-container">
+        <span class="icone-busca">
+          <svg viewBox="0 0 16 16" width="16" height="16" fill="currentColor">
+            <path
+              d="M7 1.75a5.25 5.25 0 1 0 0 10.5 5.25 5.25 0 0 0 0-10.5zM.25 7a6.75 6.75 0 1 1 12.096 4.12l3.184 3.185a.75.75 0 1 1-1.06 1.06L11.304 12.2A6.75 6.75 0 0 1 .25 7z">
+            </path>
+          </svg>
+        </span>
+        <input type="text" placeholder="O que você quer ouvir?">
+      </div>
     </div>
 
-    <!-- BARRA DO PLAYER (FOOTER MANTIDO COM SUPORTE ÀS NOVAS CLASSES) -->
-    <footer class="player-barra">
-        <div class="musica-atual">
-            <img src="mar2.jpg" alt="Capa" id="player-capa">
-            <div class="musica-info">
-                <h4 id="player-titulo">Streets - Silhouette Remix</h4>
-                <p id="player-artista">Doja Cat</p>
-            </div>
-            <i class="far fa-check-circle check-musica" id="icone-check"></i>
+    <div class="acoes-usuario">
+      <button class="btn-premium">Ver planos Premium</button>
+      <span class="btn-instalar">Instalar aplicativo</span>
+      <div class="avatar-usuario" onclick="window.location.href='perfil.html';" style="cursor: pointer;">
+        <img src="images/me.jpg" alt="Foto de Perfil" class="avatar-img-top">
+      </div>
+    </div>
+  </header>
+
+  <!-- CORPO PRINCIPAL DE 3 COLUNAS -->
+  <div class="container-principal">
+
+    <!-- COLUNA 1: BARRA LATERAL COMPACTA -->
+    <aside class="sidebar-compacta">
+      <button class="btn-lib" title="Sua Biblioteca">
+        <svg viewBox="0 0 24 24" width="24" height="24" fill="currentColor">
+          <path
+            d="M3 22a1 1 0 0 1-1-1V3a1 1 0 0 1 2 0v18a1 1 0 0 1-1 1zM15.5 2.134A1 1 0 0 0 14 3v18a1 1 0 0 0 1 1h6a1 1 0 0 0 1-1V6.464a1 1 0 0 0-.5-.866l-6-3.464zM9 2a1 1 0 0 0-1 1v18a1 1 0 1 0 2 0V3a1 1 0 0 0-1-1z">
+          </path>
+        </svg>
+      </button>
+      <div class="playlist-icones-lista" >
+        <div class="playlist-icones-lista" onclick="window.location.href='play.html';">
+        <img src="images/spt1.png" alt="Playlist 1">
         </div>
-
-        <div class="controles-player">
-            <div class="botoes-midia">
-                <button id="btn-random"><i class="fas fa-random"></i></button>
-                <button id="btn-anterior"><i class="fas fa-step-backward"></i></button>
-                <button class="play-principal" id="btn-play-principal">
-                    <i class="fas fa-play"></i>
-                    <a href="index.html" class="home">
-                        ▶
-                    </a>
-                </button>
-                <button id="btn-proximo"><i class="fas fa-step-forward"></i></button>
-                <button id="btn-repetir"><i class="fas fa-redo"></i></button>
-            </div>
-            <div class="barra-progresso-container">
-                <span id="tempo-atual">0:09</span>
-                <div class="barra-progresso">
-                    <div class="progresso-atual"></div>
-                </div>
-                <span id="tempo-total">4:02</span>
-            </div>
+        <div class="playlist-icones-lista" onclick="window.location.href='pagode.html';">
+        <img src="images/pagode.png" alt="Playlist 2">
         </div>
-
-        <div class="controles-volume">
-            <button class="btn-mini-player" title="Miniplayer"><i class="fas fa-play-circle"></i></button>
-            <button class="btn-letra" title="Letras"><i class="fas fa-microphone"></i></button>
-            <button class="btn-fila" title="Fila de reprodução"><i class="fas fa-bars"></i></button>
-            <button class="btn-dispositivo" title="Conectar a um dispositivo"><i class="fas fa-laptop"></i></button>
-            <i class="fas fa-volume-up" id="btn-volume"></i>
-            <div class="barra-volume">
-                <div class="volume-atual"></div>
-            </div>
-            <button class="btn-expandir" title="Tela cheia"><i class="fas fa-expand-alt"></i></button>
+        <div class="playlist-icones-lista" onclick="window.location.href='vibes.html';">
+        <img src="images/mar2.jpg" alt="Playlist 3">
         </div>
+        <div class="playlist-icones-lista" onclick="window.location.href='26.html';">
+        <img src="images/25.jpg" alt="Playlist 4">
+        </div>
+      </div>
+    </aside>
 
-        <!-- ELEMENTO DE ÁUDIO MANTIDO COM SUA TRILHA PADRÃO -->
-        <audio id="audio-player">
-            <source src="The Kid LAROI - NIGHTS LIKE THIS (Lyrics).mp3" type="audio/mpeg">
-            Seu navegador não suporta o elemento de áudio.
-        </audio>
-    </footer>
+    <!-- COLUNA 2: CONTEÚDO CENTRAL DA PLAYLIST -->
+    <main class="conteudo-principal">
+      <div class="cabecalho-playlist">
+        <img src="images/25.jpg" alt="Capa da Playlist" class="capa-principal-playlist">
+        <div class="info-playlist">
+          <span class="tipo-playlist">Playlist Pública</span>
+          <h1 class="titulo-playlist">2026 🤷‍♂️</h1>
+          <div class="metadados-playlist">
+            <img src="images/me.jpg" alt="Criador" class="avatar-criador">
+            <span class="criador-nome">Lara_piva</span>
+            <span>• 35 músicas</span>
+          </div>
+        </div>
+      </div>
 
-    <script src="26.js"></script>
+      <div class="barra-acoes-playlist">
+        <div class="acoes-esquerda">
+          <button id="btn-play-verde" class="btn-play-verde" title="Tocar Playlist">
+            <i class="fas fa-play"></i>
+            <svg width="24" height="24" viewBox="0 0 24 24" fill="#ffffff">
+              <path
+                d="M7.05 3.606l13.49 7.788a.7.7 0 010 1.212L7.05 20.394A.7.7 0 016 19.788V4.212a.7.7 0 011.05-.606z" />
+            </svg>
+
+          </button>
+          <button class="btn-acao-icone" title="Ordem aleatória"><i class="fas fa-random"></i></button>
+          <button class="btn-acao-icone" title="Baixar"><i class="fas fa-arrow-circle-down"></i></button>
+          <button class="btn-acao-icone" title="Mais opções"><i class="fas fa-ellipsis-h"></i></button>
+        </div>
+        <span class="texto-lista">Lista <i class="fas fa-list-ul"></i></span>
+      </div>
+
+      <div class="container-tabela">
+        <table class="tabela-musicas">
+          <thead>
+            <tr>
+              <th class="col-num">#</th>
+              <th>Título</th>
+              <th class="col-album">Álbum</th>
+              <th class="col-data">Adicionada em</th>
+              <th class="col-duracao"><i class="far fa-clock"></i></th>
+            </tr>
+          </thead>
+          <tbody id="lista-faixas-tabela"></tbody>
+        </table>
+      </div>
+    </main>
+
+    <!-- COLUNA 3: PAINEL LATERAL DIREITO -->
+    <aside class="painel-lateral-direito">
+      <div class="topo-painel-direito">
+        <h3>Tocando agora</h3>
+      </div>
+      <img id="painel-direita-capa" src="images/spt2.png" alt="Capa Atual">
+      <div class="info-agora-tocando">
+        <h2 id="painel-direita-titulo">NIGHTS LIKE THIS</h2>
+        <p id="painel-direita-artista">The Kid LAROI</p>
+      </div>
+      <div class="card-letra-previa">
+        <h4>Letra</h4>
+        <p>Carregando letra...</p>
+      </div>
+    </aside>
+
+  </div>
+
+  <!-- ELEMENTO DE ÁUDIO -->
+  <audio id="audio-player"></audio>
+
+  <!-- BARRA DO PLAYER INFERIOR (IGUAL AO INDEX) -->
+  <footer class="player-barra">
+    <div class="musica-atual">
+      <img id="player-capa" src="images/spt2.png" alt="Capa">
+      <div class="musica-info">
+        <h4 id="player-titulo">NIGHTS LIKE THIS</h4>
+        <p id="player-artista">The Kid LAROI</p>
+      </div>
+      <button class="btn-adicionar" title="Adicionar aos favoritos">
+        <svg viewBox="0 0 16 16" width="16" height="16" fill="currentColor">
+          <path d="M8 1.5a6.5 6.5 0 1 0 0 13 6.5 6.5 0 0 0 0-13zM0 8a8 8 0 1 1 16 0A8 8 0 0 1 0 8z"></path>
+          <path
+            d="M11.75 8a.75.75 0 0 1-.75.75H8.75V11a.75.75 0 0 1-1.5 0V8.75H5a.75.75 0 0 1 0-1.5h2.25V5a.75.75 0 0 1 1.5 0v2.25H11a.75.75 0 0 1 .75.75z">
+          </path>
+        </svg>
+      </button>
+    </div>
+
+    <div class="controles-player">
+      <div class="botoes-midia">
+        <button title="Aleatório">
+          <svg viewBox="0 0 16 16" width="16" height="16" fill="currentColor">
+            <path
+              d="M13.151.922a.75.75 0 1 0-1.06 1.06L13.109 3H11.16a3.75 3.75 0 0 0-2.873 1.34l-6.173 7.356A2.25 2.25 0 0 1 .39 12.5H0V14h.391a3.75 3.75 0 0 0 2.873-1.34l6.173-7.356a2.25 2.25 0 0 1 1.724-.804h1.947l-1.017 1.018a.75.75 0 0 0 1.06 1.06L15.98 3.75 13.15.922zM.391 3.5H0V2h.391c1.109 0 2.16.49 2.873 1.34L4.89 5.277l-.979 1.167-1.796-2.14A2.25 2.25 0 0 0 .39 3.5z">
+            </path>
+            <path
+              d="m7.5 10.723.98-1.167.957 1.14a2.25 2.25 0 0 0 1.724.804h1.947l-1.017-1.018a.75.75 0 1 1 1.06-1.06l2.829 2.828-2.829 2.828a.75.75 0 1 1-1.06-1.06L13.109 13H11.16a3.75 3.75 0 0 1-2.873-1.34l-.787-.938z">
+            </path>
+          </svg>
+        </button>
+
+        <button id="btn-anterior" title="Anterior">
+          <svg viewBox="0 0 16 16" width="16" height="16" fill="currentColor">
+            <path
+              d="M3.3 1a.7.7 0 0 1 .7.7v5.15l9.95-5.744a.7.7 0 0 1 1.05.606v12.575a.7.7 0 0 1-1.05.607L4 9.149V14.3a.7.7 0 0 1-.7.7H1.7a.7.7 0 0 1-.7-.7V1.7a.7.7 0 0 1 .7-.7h1.6z">
+            </path>
+          </svg>
+        </button>
+
+        <button id="btn-play-principal" class="play-principal" title="Tocar">
+          <svg viewBox="0 0 16 16" width="16" height="16" fill="currentColor">
+            <path
+              d="M3 1.713a.7.7 0 0 1 1.05-.607l10.89 6.288a.7.7 0 0 1 0 1.212L4.05 14.894A.7.7 0 0 1 3 14.288V1.713z">
+            </path>
+          </svg>
+        </button>
+
+        <button id="btn-proximo" title="Próxima">
+          <svg viewBox="0 0 16 16" width="16" height="16" fill="currentColor">
+            <path
+              d="M12.7 1a.7.7 0 0 0-.7.7v5.15L2.05 1.107A.7.7 0 0 0 1 1.712v12.575a.7.7 0 0 0 1.05.607L12 9.149V14.3a.7.7 0 0 0 .7.7h1.6a.7.7 0 0 0 .7-.7V1.7a.7.7 0 0 0-.7-.7h-1.6z">
+            </path>
+          </svg>
+        </button>
+
+        <button title="Repetir">
+          <svg viewBox="0 0 16 16" width="16" height="16" fill="currentColor">
+            <path
+              d="M0 4.75A3.75 3.75 0 0 1 3.75 1h8.5A3.75 3.75 0 0 1 16 4.75v5a3.75 3.75 0 0 1-3.75 3.75H9.81l1.018 1.018a.75.75 0 1 1-1.06 1.06L6.939 12.75l2.829-2.828a.75.75 0 1 1 1.06 1.06L9.811 12h2.439a2.25 2.25 0 0 0 2.25-2.25v-5a2.25 2.25 0 0 0-2.25-2.25h-8.5A2.25 2.25 0 0 0 1.5 4.75v5A2.25 2.25 0 0 0 3.75 12H5v1.5H3.75A3.75 3.75 0 0 1 0 9.75v-5z">
+            </path>
+          </svg>
+        </button>
+      </div>
+
+      <div class="barra-progresso-container">
+        <span id="tempo-atual">0:00</span>
+        <div id="barra-progresso-clique" class="barra-progresso">
+          <div id="barra-progresso-preenchimento" class="progresso-atual" style="width: 0%;"></div>
+        </div>
+        <span id="tempo-total">0:00</span>
+      </div>
+    </div>
+
+    <div class="controles-volume">
+      <button title="Letra">
+        <svg viewBox="0 0 16 16" width="16" height="16" fill="none" stroke="currentColor" stroke-width="1.5"
+          stroke-linecap="round" stroke-linejoin="round">
+          <path d="M12 2a2.828 2.828 0 1 1 4 4L7.5 14.5 3 15l.5-4.5L12 2z"></path>
+          <path d="M10.5 3.5l4 4"></path>
+        </svg>
+      </button>
+
+      <button title="Fila">
+        <svg viewBox="0 0 16 16" width="16" height="16" fill="currentColor">
+          <path
+            d="M15 15H1v-1.5h14V15zm0-4.5H1V9h14v1.5zm-14-7A2.5 2.5 0 0 1 3.5 1h9a2.5 2.5 0 0 1 0 5h-9A2.5 2.5 0 0 1 1 3.5zm2.5-1a1 1 0 0 0 0 2h9a1 1 0 1 0 0-2h-9z">
+          </path>
+        </svg>
+      </button>
+
+      <button title="Conectar dispositivo">
+        <svg viewBox="0 0 16 16" width="16" height="16" fill="currentColor">
+          <path
+            d="M6 2.75C6 1.784 6.784 1 7.75 1h6.5c.966 0 1.75.784 1.75 1.75v10.5A1.75 1.75 0 0 1 14.25 15h-6.5A1.75 1.75 0 0 1 6 13.25V2.75zm1.75-.25a.25.25 0 0 0-.25.25v10.5c0 .138.112.25.25.25h6.5a.25.25 0 0 0 .25-.25V2.75a.25.25 0 0 0-.25-.25h-6.5zm-6 0a.25.25 0 0 0-.25.25v6.5c0 .138.112.25.25.25H4V11H1.75A1.75 1.75 0 0 1 0 9.25v-6.5C0 1.784.784 1 1.75 1H4v1.5H1.75zM4 15H2v-1.5h2V15z">
+          </path>
+          <path d="M13 10a2 2 0 1 1-4 0 2 2 0 0 1 4 0zm-1-5a1 1 0 1 1-2 0 1 1 0 0 1 2 0z"></path>
+        </svg>
+      </button>
+
+      <button id="btn-volume" title="Mudo">
+        <svg viewBox="0 0 16 16" width="16" height="16" fill="currentColor">
+          <path
+            d="M9.741.85a.75.75 0 0 1 .375.65v13a.75.75 0 0 1-1.125.65l-6.925-4a3.642 3.642 0 0 1-1.33-4.967 3.639 3.639 0 0 1 1.33-1.332l6.925-4a.75.75 0 0 1 .75 0zm-6.924 5.3a2.139 2.139 0 0 0 0 3.7l5.8 3.35V2.8l-5.8 3.35zm8.683 4.29V5.56a2.75 2.75 0 0 1 0 4.88z">
+          </path>
+          <path d="M11.5 13.614a5.752 5.752 0 0 0 0-11.228v1.55a4.252 4.252 0 0 1 0 8.127v1.55z"></path>
+        </svg>
+      </button>
+
+      <div id="barra-volume-clique" class="barra-volume">
+        <div id="barra-volume-preenchimento" class="volume-atual" style="width: 50%;"></div>
+      </div>
+
+      <button title="Miniplayer">
+        <button title="Tela cheia">
+          <svg viewBox="0 0 16 16" width="16" height="16" fill="currentColor">
+            <path
+              d="M6.53 9.47a.75.75 0 0 1 0 1.06l-2.72 2.72h1.018a.75.75 0 0 1 0 1.5H1.25v-3.579a.75.75 0 0 1 1.5 0v1.018l2.72-2.72a.75.75 0 0 1 1.06 0zm2.94-2.94a.75.75 0 0 1 0-1.06l2.72-2.72h-1.018a.75.75 0 1 1 0-1.5h3.578v3.579a.75.75 0 0 1-1.5 0V3.81l-2.72 2.72a.75.75 0 0 1-1.06 0z">
+            </path>
+          </svg>
+        </button>
+    </div>
+  </footer>
+
+  <script src="26.js"></script>
 </body>
 
 </html>

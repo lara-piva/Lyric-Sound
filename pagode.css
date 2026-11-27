@@ -6,7 +6,7 @@
 }
 
 body {
-  background-color: #06060c; /* Preto azulado profundo */
+  background-color: #06060c;
   color: #ffffff;
   overflow: hidden;
   height: 100vh;
@@ -14,7 +14,7 @@ body {
   flex-direction: column;
 }
 
-/* BARRA SUPERIOR (HEADER) */
+/* BARRA SUPERIOR */
 .barra-topo {
   height: 64px;
   background-color: #06060c;
@@ -41,6 +41,11 @@ body {
   width: 500px;
 }
 
+.home {
+  color: inherit;
+  text-decoration: none;
+}
+
 .home-btn {
   background-color: #161633;
   border: 1px solid #232342;
@@ -53,9 +58,7 @@ body {
   display: flex;
   align-items: center;
   justify-content: center;
-  transition:
-    transform 0.2s,
-    box-shadow 0.2s;
+  transition: transform 0.2s, box-shadow 0.2s;
 }
 
 .home-btn:hover {
@@ -130,9 +133,7 @@ body {
   font-weight: bold;
   font-size: 14px;
   cursor: pointer;
-  transition:
-    transform 0.2s,
-    box-shadow 0.2s;
+  transition: transform 0.2s, box-shadow 0.2s;
 }
 
 .btn-premium:hover {
@@ -171,19 +172,25 @@ body {
 }
 
 .avatar-usuario {
-  width: 32px;
-  height: 32px;
-  background-color: #161633;
-  border: 1px solid #232342;
-  color: #9b51e0;
+  width: 40px;
+  height: 40px;
   border-radius: 50%;
+  border: 2px solid #6c46ed;
+  padding: 2px;
   display: flex;
   align-items: center;
   justify-content: center;
-  cursor: pointer;
+  overflow: hidden;
 }
 
-/* CORPO PRINCIPAL DO APP (ESTRUTURA DE 3 COLUNAS) */
+.avatar-usuario img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  border-radius: 50%;
+}
+
+/* CORPO PRINCIPAL */
 .container-principal {
   display: flex;
   flex: 1;
@@ -239,9 +246,8 @@ body {
   border-radius: 6px;
   border: 1px solid #161633;
   cursor: pointer;
-  transition:
-    transform 0.2s,
-    border-color 0.2s;
+  object-fit: cover;
+  transition: transform 0.2s, border-color 0.2s;
 }
 
 .playlist-icones-lista img:hover {
@@ -249,7 +255,7 @@ body {
   border-color: #00d2ff;
 }
 
-/* ÁREA DE CONTEÚDO CENTRAL MODIFICADA (VISUAL DA PLAYLIST DO SPRINT) */
+/* ÁREA DE CONTEÚDO CENTRAL */
 .conteudo-principal {
   flex: 1;
   background: linear-gradient(to bottom, #141b41 0%, #0a0a14 40%, #06060c 100%);
@@ -259,7 +265,6 @@ body {
   overflow-y: auto;
 }
 
-/* Elementos internos da Playlist central */
 .cabecalho-playlist {
   display: flex;
   align-items: flex-end;
@@ -308,7 +313,7 @@ body {
   width: 24px;
   height: 24px;
   border-radius: 50%;
-  border: 1px solid #9b51e0;
+  border: 1px solid #730dd1;
 }
 
 .criador-nome {
@@ -316,7 +321,6 @@ body {
   color: #ffffff;
 }
 
-/* Barra de Botões e Ícones da Playlist */
 .barra-acoes-playlist {
   display: flex;
   justify-content: space-between;
@@ -343,9 +347,7 @@ body {
   justify-content: center;
   cursor: pointer;
   padding-left: 2px;
-  transition:
-    transform 0.2s,
-    box-shadow 0.2s;
+  transition: transform 0.2s, box-shadow 0.2s;
 }
 
 .btn-play-verde:hover {
@@ -373,7 +375,7 @@ body {
   cursor: pointer;
 }
 
-/* TABELA DE REPRODUÇÃO DO SPOTIFY */
+/* TABELA DE REPRODUÇÃO */
 .container-tabela {
   padding: 0 32px 32px 32px;
 }
@@ -418,17 +420,21 @@ body {
   width: 45px;
   padding-left: 12px !important;
 }
+
 .col-titulo {
   display: flex;
   align-items: center;
   gap: 14px;
 }
+
 .col-album {
   width: 25%;
 }
+
 .col-data {
   width: 22%;
 }
+
 .col-duracao {
   width: 60px;
   text-align: right;
@@ -455,10 +461,22 @@ body {
   color: #8f9cae;
 }
 
-/* Destaca com ciano a faixa tocando agora */
 .linha-musica-tabela.tocando-agora h4 {
   color: #00d2ff !important;
   text-shadow: 0 0 5px rgba(0, 210, 255, 0.4);
+}
+
+/* PAINEL LATERAL DIREITO */
+.painel-lateral-direito {
+  width: 280px;
+  background-color: #0a0a14;
+  border: 1px solid #161633;
+  border-radius: 12px;
+  padding: 20px;
+  display: flex;
+  flex-direction: column;
+  gap: 16px;
+  overflow-y: auto;
 }
 
 .topo-painel-direito h3 {
@@ -511,7 +529,7 @@ body {
   line-height: 1.4;
 }
 
-/* BARRA DO PLAYER INFERIOR */
+/* BARRA DO PLAYER INFERIOR (IGUAL AO INDEX) */
 .player-barra {
   height: 90px;
   background-color: #0a0a14;
@@ -534,10 +552,13 @@ body {
   height: 56px;
   border-radius: 6px;
   border: 1px solid #161633;
+  object-fit: cover;
 }
 
 .musica-info h4 {
   font-size: 14px;
+  font-weight: 600;
+  margin-bottom: 2px;
   color: #ffffff;
 }
 
@@ -546,11 +567,20 @@ body {
   color: #8f9cae;
 }
 
-.check-musica {
-  color: #00d2ff;
-  font-size: 16px;
-  margin-left: 10px;
+.btn-adicionar {
+  background: none;
+  border: none;
+  color: #8f9cae;
+  margin-left: 8px;
   cursor: pointer;
+  display: flex;
+  align-items: center;
+  transition: color 0.2s, transform 0.2s;
+}
+
+.btn-adicionar:hover {
+  color: #00d2ff;
+  transform: scale(1.1);
 }
 
 .controles-player {
@@ -559,178 +589,126 @@ body {
   align-items: center;
   gap: 8px;
   width: 40%;
+  max-width: 600px;
 }
 
 .botoes-midia {
   display: flex;
   align-items: center;
-  gap: 24px;
+  gap: 22px;
 }
 
 .botoes-midia button {
   background: none;
   border: none;
   color: #8f9cae;
-  font-size: 14px;
   cursor: pointer;
-  transition:
-    color 0.2s,
-    transform 0.2s;
-}
-
-.botoes-midia button:hover {
-  color: white;
-}
-
-/* Botão de Play Customizado */
-.botoes-midia .play-principal {
-  background: linear-gradient(45deg, #00d2ff, #9b51e0);
-  color: white;
-  width: 36px;
-  height: 36px;
-  border-radius: 50%;
   display: flex;
-  align-items: center;
-  justify-content: center;
-  font-size: 14px;
-  padding-left: 2px;
-  transition:
-    transform 0.2s,
-    box-shadow 0.2s;
+align-items: center;
+justify-content: center;
+transition: color 0.2s, transform 0.2s;
+}
+.botoes-midia button:hover {
+color: #ffffff;
+}
+.botoes-midia .play-principal {
+background: linear-gradient(45deg, #00d2ff, #9b51e0);
+color: #ffffff;
+width: 34px;
+height: 34px;
+border-radius: 50%;
 }
 .botoes-midia .play-principal:hover {
-  transform: scale(1.1);
-  box-shadow: 0 0 10px rgba(155, 81, 224, 0.6);
+transform: scale(1.08);
+box-shadow: 0 0 10px rgba(155, 81, 224, 0.6);
 }
-/* Controle da Barra de Progresso */
 .barra-progresso-container {
-  display: flex;
-  align-items: center;
-  gap: 8px;
-  width: 100%;
+display: flex;
+align-items: center;
+gap: 10px;
+width: 100%;
 }
 .barra-progresso-container span {
-  font-size: 11px;
-  color: #8f9cae;
-  width: 35px;
-  text-align: center;
+font-size: 11px;
+color: #8f9cae;
+min-width: 32px;
+text-align: center;
 }
 .barra-progresso {
-  flex: 1;
-  height: 4px;
-  background-color: #232342;
-  border-radius: 2px;
-  cursor: pointer;
+flex: 1;
+height: 4px;
+background-color: #232342;
+border-radius: 2px;
+cursor: pointer;
+position: relative;
 }
 .progresso-atual {
-  width: 0%; /* Iniciado em zero para o JS controlar */
-  height: 100%;
-  background: linear-gradient(to right, #00d2ff, #9b51e0);
-  border-radius: 2px;
+width: 0%;
+height: 100%;
+background: linear-gradient(to right, #00d2ff, #9b51e0);
+border-radius: 2px;
 }
-/* ==========================================================================
-   ESTILIZAÇÃO DA BARRA DE ROLAGEM MINIMALISTA (ESTILO SPOTIFY)
-   ========================================================================== */
-
-/* 1. Alvo: Controla a barra da área da playlist central */
-.conteudo-principal::-webkit-scrollbar {
-  width: 12px;               /* Largura da barra vertical */
-  height: 12px;              /* Altura da barra horizontal (se houver) */
+.controles-volume {
+display: flex;
+align-items: center;
+gap: 14px;
+width: 30%;
+justify-content: flex-end;
 }
-
-/* Controla o fundo por onde o cursor desliza (deixa invisível/transparente) */
-.conteudo-principal::-webkit-scrollbar-track {
-  background: transparent;   
+.controles-volume button {
+background: none;
+border: none;
+color: #8f9cae;
+cursor: pointer;
+display: flex;
+align-items: center;
+justify-content: center;
+transition: color 0.2s;
 }
-
-/* Controla o indicador deslizante (o "foguete" da barra) */
-.conteudo-principal::-webkit-scrollbar-thumb {
-  background-color: rgba(255, 255, 255, 0.3); /* Cor cinza translúcida */
-  border-radius: 6px;                          /* Deixa as pontas arredondadas */
-  border: 3px solid transparent;               /* Cria um espaçamento interno falso */
-  background-clip: padding-box;                /* Garante o efeito do espaçamento */
+.controles-volume button:hover {
+color: #ffffff;
 }
-
-/* Altera a cor do indicador quando o usuário passa o mouse por cima */
-.conteudo-principal::-webkit-scrollbar-thumb:hover {
-  background-color: rgba(255, 255, 255, 0.5); /* Fica um pouco mais clara */
+.barra-volume {
+width: 90px;
+height: 4px;
+background-color: #232342;
+border-radius: 2px;
+cursor: pointer;
 }
-
-
-/* 2. Alvo Opcional: Se a sua lista de ícones da sidebar esquerda também esticar */
-.playlist-icones-lista::-webkit-scrollbar {
-  width: 4px; /* Mais fina para espaços compactos */
+.volume-atual {
+height: 100%;
+background: linear-gradient(to right, #00d2ff, #9b51e0);
+border-radius: 2px;
 }
-
-.playlist-icones-lista::-webkit-scrollbar-track {
-  background: transparent;
-}
-
-.playlist-icones-lista::-webkit-scrollbar-thumb {
-  background-color: rgba(255, 255, 255, 0.2);
-  border-radius: 2px;
-}
-.icone-navegar{
-  color: inherit; 
-  text-decoration: none; 
-  display: flex; 
-  align-items: center; 
-  justify-content: center; 
-  cursor: pointer; 
-  font-style: normal; 
-  font-size: 1.2rem;
-}
-.home{
-  color: inherit; 
-  text-decoration: none; 
-}
-.img1 {
-    width: 150px;
-    height: auto; /* Mantém a proporção original */
-  }
-
-/* PAINEL LATERAL DIREITO (CONTEÚDO EXPANDIDO DA FILA) */
-.painel-lateral-direito {
-  width: 280px;
-  background-color: #0a0a14;
-  border: 1px solid #161633;
-  border-radius: 12px;
-  padding: 20px;
-  display: flex;
-  flex-direction: column;
-  gap: 16px;
-  overflow-y: auto; /* Permite o deslize quando o conteúdo for grande */
-}
-
-/* Estilização da barra de rolagem do painel direito (Igual ao centro) */
+/* SCROLLBAR MINIMALISTA */
+.conteudo-principal::-webkit-scrollbar,
 .painel-lateral-direito::-webkit-scrollbar {
-  width: 12px;               /* Largura da barra vertical */
-  height: 12px;              /* Altura da barra horizontal */
+width: 12px;
 }
-
-/* Controla o fundo por onde o cursor desliza (deixa transparente) */
+.conteudo-principal::-webkit-scrollbar-track,
 .painel-lateral-direito::-webkit-scrollbar-track {
-  background: transparent;   
+background: transparent;
 }
-
-/* Controla o indicador deslizante (Estilo Spotify translúcido) */
+.conteudo-principal::-webkit-scrollbar-thumb,
 .painel-lateral-direito::-webkit-scrollbar-thumb {
-  background-color: rgba(255, 255, 255, 0.3); /* Cor cinza translúcida */
-  border-radius: 6px;                          /* Deixa as pontas arredondadas */
-  border: 3px solid transparent;               /* Cria o espaçamento que elimina as setas */
-  background-clip: padding-box;                /* Garante o efeito do espaçamento */
+background-color: rgba(255, 255, 255, 0.3);
+border-radius: 6px;
+border: 3px solid transparent;
+background-clip: padding-box;
 }
-
-/* Altera a cor do indicador ao passar o mouse por cima */
+.conteudo-principal::-webkit-scrollbar-thumb:hover,
 .painel-lateral-direito::-webkit-scrollbar-thumb:hover {
-  background-color: rgba(255, 255, 255, 0.5); /* Fica um pouco mais clara */
+background-color: rgba(255, 255, 255, 0.5);
 }
-.avatar {
-  width: 40px;
-  height: 40px;
-  border-radius: 50%;
-  object-fit: cover;
-  border: 3px solid;
+.playlist-icones-lista::-webkit-scrollbar {
+width: 4px;
+}
+.playlist-icones-lista::-webkit-scrollbar-track {
+background: transparent;
+}
+.playlist-icones-lista::-webkit-scrollbar-thumb {
+background-color: rgba(255, 255, 255, 0.2);
+border-radius: 2px;
 }
 
 /* Barra Superior / Header - Igual ao Print */
