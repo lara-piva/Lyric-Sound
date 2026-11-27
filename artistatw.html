@@ -1,0 +1,224 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>The Weeknd | Spotify</title>
+    <link rel="stylesheet" href="artistatw.css">
+</head>
+<body>
+ <header class="barra-topo">
+        <div class="busca-central">
+            <button class="home-btn" title="Início">
+                <svg width="22" height="22" viewBox="0 0 24 24" fill="#6c46ed">
+                    <path d="M12.5 3.247a1 1 0 0 0-1 0L4 7.577V20h4.5v-6a1 1 0 0 1 1-1h5a1 1 0 0 1 1 1v6H20V7.577l-7.5-4.33zm-2-1.732a3 3 0 0 1 3 0l7.5 4.33a2 2 0 0 1 1 1.732V21a1 1 0 0 1-1 1h-6.5a1 1 0 0 1-1-1v-6h-3v6a1 1 0 0 1-1 1H3a1 1 0 0 1-1-1V7.577a2 2 0 0 1 1-1.732l7.5-4.33z"/>
+                </svg>
+            </button>
+
+            <div class="input-busca-container">
+                <span class="icone-busca">
+                    <svg viewBox="0 0 16 16" width="16" height="16" fill="currentColor">
+                        <path
+                            d="M7 1.75a5.25 5.25 0 1 0 0 10.5 5.25 5.25 0 0 0 0-10.5zM.25 7a6.75 6.75 0 1 1 12.096 4.12l3.184 3.185a.75.75 0 1 1-1.06 1.06L11.304 12.2A6.75 6.75 0 0 1 .25 7z">
+                        </path>
+                    </svg>
+                </span>
+                <input type="text" placeholder="O que você quer ouvir?">
+            </div>
+        </div>
+
+        <div class="acoes-usuario">
+            <button class="btn-premium">Ver planos Premium</button>
+            <span class="btn-instalar">Instalar aplicativo</span>
+            <div class="avatar-usuario" onclick="window.location.href='perfil.html';" style="cursor: pointer;">
+                <img src="images/me.jpg" alt="Foto de Perfil" class="avatar-img-top">
+            </div>
+        </div>
+    </header>
+    
+    <!-- Banner Principal com o texto sobreposto -->
+    <div class="banner">
+        <div class="banner-content">
+            <div class="verified-badge">
+                <svg width="24" height="24" viewBox="0 0 24 24" fill="none">
+                    <path d="M12 2L14.4 4.1L17.5 3.6L18.6 6.6L21.5 7.9L20.8 11L22.5 13.7L20.3 16L20.4 19.2L17.3 19.9L15.6 22.6L12.7 21.4L9.8 22.6L8.1 19.9L5 19.2L5.1 16L2.9 13.7L4.6 11L3.9 7.9L6.8 6.6L7.9 3.6L11 4.1L12 2Z" fill="#a8e6b4"/>
+                    <path d="M10.2 15.6L7.1 12.5L8.5 11.1L10.2 12.8L15.5 7.5L16.9 8.9L10.2 15.6Z" fill="#121212"/>
+                </svg>
+                <span>Verificado pelo Spotify</span>
+            </div>
+            <h1>The Weeknd</h1>
+            <p class="monthly-listeners">117,5 mi ouvintes mensais</p>
+        </div>
+    </div>
+
+    <!-- Conteúdo Principal -->
+    <main class="main-container">
+        
+        <!-- Barra de Ações (Play, Prévia, Aleatório, Seguir, Mais) -->
+        <div class="action-bar">
+            <button class="play-btn" aria-label="Tocar">
+                <svg width="24" height="24" viewBox="0 0 24 24" fill="#000000">
+                    <path d="M7.05 3.606l13.49 7.788a.7.7 0 010 1.212L7.05 20.394A.7.7 0 016 19.788V4.212a.7.7 0 011.05-.606z"/>
+                </svg>
+            </button>
+
+            <button class="canvas-preview-btn" aria-label="Prévia">
+                <img src="images/theWeeknd.jpg" alt="Prévia">
+            </button>
+
+            <button class="action-icon-btn" aria-label="Ordem aleatória">
+                <svg width="24" height="24" viewBox="0 0 24 24" fill="currentColor">
+                    <path d="M13.151.922a.75.75 0 10-1.06 1.06L13.109 3H11.16a3.75 3.75 0 00-2.873 1.34l-6.173 7.356A2.25 2.25 0 01.39 12.5H0V14h.391a3.75 3.75 0 002.873-1.34l6.173-7.356a2.25 2.25 0 011.724-.804h1.947l-1.017 1.018a.75.75 0 001.06 1.06L15.98 3.75 13.15.922zM.391 3.5H0V2h.391c1.109 0 2.16.49 2.873 1.34L4.89 5.277l-.979 1.167-1.796-2.14A2.25 2.25 0 00.39 3.5z"/>
+                    <path d="M7.5 10.723l.98-1.167.957 1.14a2.25 2.25 0 001.724.804h1.947l-1.017-1.018a.75.75 0 111.06-1.06l2.829 2.828-2.829 2.828a.75.75 0 11-1.06-1.06L13.109 13H11.16a3.75 3.75 0 01-2.873-1.34l-.787-.938z"/>
+                </svg>
+            </button>
+
+            <button class="follow-btn">Seguir</button>
+
+            <button class="action-icon-btn" aria-label="Mais opções">
+                <svg width="24" height="24" viewBox="0 0 24 24" fill="currentColor">
+                    <path d="M4.5 13.5a1.5 1.5 0 100-3 1.5 1.5 0 000 3zm15 0a1.5 1.5 0 100-3 1.5 1.5 0 000 3zm-7.5 0a1.5 1.5 0 100-3 1.5 1.5 0 000 3z"/>
+                </svg>
+            </button>
+        </div>
+
+        <!-- Seção Populares -->
+        <section>
+            <h2>Populares</h2>
+            <div class="popular-table">
+                
+                <!-- Música 1 -->
+                <div class="popular-row">
+                    <span class="track-index">1</span>
+                    <div class="track-info">
+                        <img src="images/OneoftheGirls.png" alt="One Of The Girls" class="track-img">
+                        <div class="track-meta">
+                            <span class="track-title">One Of The Girls (with JENNIE, Lily Rose Depp)</span>
+                            <span class="track-artists">The Weeknd, JENNIE, Lily-Rose Depp</span>
+                        </div>
+                    </div>
+                    <span class="track-plays">2.980.572.767</span>
+                    <div class="track-right">
+                        <span class="verified-icon-check">✔</span>
+                        <span class="track-duration">4:04</span>
+                    </div>
+                </div>
+
+                <!-- Música 2 -->
+                <div class="popular-row">
+                    <span class="track-index">2</span>
+                    <div class="track-info">
+                        <img src="images/Starboy.png" alt="Starboy" class="track-img">
+                        <div class="track-meta">
+                            <span class="track-title">Starboy</span>
+                            <span class="track-artists"><span class="explicit-badge">E</span> The Weeknd, Daft Punk</span>
+                        </div>
+                    </div>
+                    <span class="track-plays">4.885.326.906</span>
+                    <div class="track-right">
+                        <span class="verified-icon-check">✔</span>
+                        <span class="track-duration">3:50</span>
+                    </div>
+                </div>
+
+                <!-- Música 3 -->
+                <div class="popular-row">
+                    <span class="track-index">3</span>
+                    <div class="track-info">
+                        <img src="images/Blinding.png" alt="Blinding Lights" class="track-img">
+                        <div class="track-meta">
+                            <span class="track-title">Blinding Lights</span>
+                            <span class="track-artists">The Weeknd</span>
+                        </div>
+                    </div>
+                    <span class="track-plays">5.695.462.227</span>
+                    <div class="track-right">
+                        <span class="verified-icon-check">✔</span>
+                        <span class="track-duration">3:20</span>
+                    </div>
+                </div>
+
+                <!-- Música 4 -->
+                <div class="popular-row">
+                    <span class="track-index">4</span>
+                    <div class="track-info">
+                        <img src="images/Starboy.png" alt="Die For You" class="track-img">
+                        <div class="track-meta">
+                            <span class="track-title">Die For You</span>
+                            <span class="track-artists">The Weeknd</span>
+                        </div>
+                    </div>
+                    <span class="track-plays">3.518.486.845</span>
+                    <div class="track-right">
+                        <span class="verified-icon-check">✔</span>
+                        <span class="track-duration">4:20</span>
+                    </div>
+                </div>
+
+                <!-- Música 5 -->
+                <div class="popular-row">
+                    <span class="track-index">5</span>
+                    <div class="track-info">
+                        <img src="images/Hurry.png" alt="Timeless (feat Playboi Carti)" class="track-img">
+                        <div class="track-meta">
+                            <span class="track-title">Timeless (feat Playboi Carti)</span>
+                            <span class="track-artists">The Weeknd, Playboi Carti</span>
+                        </div>
+                    </div>
+                    <span class="track-plays">1.768.683.699</span>
+                    <div class="track-right">
+                        <span class="verified-icon-check">✔</span>
+                        <span class="track-duration">4:16</span>
+                    </div>
+                </div>
+
+            </div>
+        </section>
+
+        <!-- Seção Discografia -->
+        <section class="discografia-secao">
+            <div class="discografia-header">
+                <h2>Discografia</h2>
+                <span class="mostrar-tudo">Mostrar tudo</span>
+            </div>
+
+            <div class="filtros-discografia">
+                <button class="filtro-btn ativo">Lançamentos populares</button>
+                <button class="filtro-btn">Álbuns</button>
+                <button class="filtro-btn">Singles e EPs</button>
+                <button class="filtro-btn">Compilações</button>
+            </div>
+
+            <div class="grid-container">
+                 <div class="card">
+                    <img src="images/Starboy.png" alt="After Hours" class="card-img">
+                    <div class="card-title">After Hours</div>
+                    <div class="card-desc">2020 • Álbum</div>
+                </div>
+                <div class="card">
+                    <img src="images/Blinding.png" alt="Starboy" class="card-img">
+                    <div class="card-title">Starboy</div>
+                    <div class="card-desc">2016 • Álbum</div>
+                </div>
+                <div class="card">
+                    <img src="images/Hurry.png" alt="After Hours" class="card-img">
+                    <div class="card-title">Hurry Up Tomorrow</div>
+                    <div class="card-desc">2025 • Álbum</div>
+                </div>
+                 <div class="card">
+                    <img src="images/Beauty.png" alt="After Hours" class="card-img">
+                    <div class="card-title">Beauty Behind The Madness</div>
+                    <div class="card-desc">2015 • Álbum</div>
+                </div>
+                <div class="card">
+                    <img src="images/House.png" alt="After Hours" class="card-img">
+                    <div class="card-title">House Of Balloons (Original)</div>
+                    <div class="card-desc">2011 • Álbum</div>
+                </div>
+            </div>
+        </section>
+
+    </main>
+<script src="artistatw.js"></script>
+</body>
+</html>

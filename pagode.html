@@ -13,34 +13,32 @@
 <body>
 
     <!-- BARRA SUPERIOR DE NAVEGAÇÃO -->
-    <header class="barra-topo">
-        <div class="logo-topo">
-            <i class="fab fa-spotify"></i>
-        </div>
-
+ <header class="barra-topo">
         <div class="busca-central">
-            <div><button class="home-btn">
-                    <i class="fas fa-home"></i>
-                    <a href="index.html" class="home">
-                        𖠿
-                    </a>
-                </button>
-            </div>
+            <button class="home-btn" title="Início">
+                <svg width="22" height="22" viewBox="0 0 24 24" fill="#6c46ed">
+                    <path d="M12.5 3.247a1 1 0 0 0-1 0L4 7.577V20h4.5v-6a1 1 0 0 1 1-1h5a1 1 0 0 1 1 1v6H20V7.577l-7.5-4.33zm-2-1.732a3 3 0 0 1 3 0l7.5 4.33a2 2 0 0 1 1 1.732V21a1 1 0 0 1-1 1h-6.5a1 1 0 0 1-1-1v-6h-3v6a1 1 0 0 1-1 1H3a1 1 0 0 1-1-1V7.577a2 2 0 0 1 1-1.732l7.5-4.33z"/>
+                </svg>
+            </button>
+
             <div class="input-busca-container">
-                <i class="fas fa-search icone-busca"></i>
+                <span class="icone-busca">
+                    <svg viewBox="0 0 16 16" width="16" height="16" fill="currentColor">
+                        <path
+                            d="M7 1.75a5.25 5.25 0 1 0 0 10.5 5.25 5.25 0 0 0 0-10.5zM.25 7a6.75 6.75 0 1 1 12.096 4.12l3.184 3.185a.75.75 0 1 1-1.06 1.06L11.304 12.2A6.75 6.75 0 0 1 .25 7z">
+                        </path>
+                    </svg>
+                </span>
                 <input type="text" placeholder="O que você quer ouvir?">
-                <!-- Redirecionamento adicionado no ícone ao lado do input -->
-                <i class="fas fa-folder-open icone-navegar" onclick="window.location.href='outro-arquivo.html'"
-                    style="cursor: pointer;"></i>
             </div>
         </div>
 
         <div class="acoes-usuario">
             <button class="btn-premium">Ver planos Premium</button>
-            <button class="btn-instalar"><i class="far fa-arrow-alt-circle-down"></i> Instalar aplicativo</button>
-            <img class="img1" src="logoo.png">
-            <button class="notificacao-btn"><i class="far fa-bell"></i></button>
-            <div class="avatar-usuario"><i class="fas fa-user"></i><img class="avatar" src="me.jpg" alt="me"></div>
+            <span class="btn-instalar">Instalar aplicativo</span>
+            <div class="avatar-usuario" onclick="window.location.href='perfil.html';" style="cursor: pointer;">
+                <img src="images/me.jpg" alt="Foto de Perfil" class="avatar-img-top">
+            </div>
         </div>
     </header>
 

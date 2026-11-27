@@ -32,7 +32,6 @@ body {
   width: 500px;
 }
 
-/* Botão de Casinha Redondo */
 .home-btn {
   background-color: #110e24;
   border: none;
@@ -51,7 +50,6 @@ body {
   transform: scale(1.05);
 }
 
-/* Container Oval de Pesquisa */
 .input-busca-container {
   position: relative;
   flex: 1;
@@ -80,6 +78,8 @@ body {
   top: 50%;
   transform: translateY(-50%);
   color: #8f9cae;
+  display: flex;
+  align-items: center;
 }
 
 .acoes-usuario {
@@ -88,7 +88,6 @@ body {
   gap: 20px;
 }
 
-/* Botão Premium com Degradê Roxo/Azul */
 .btn-premium {
   background: linear-gradient(135deg, #6c46ed, #00bfff);
   color: #ffffff;
@@ -116,7 +115,6 @@ body {
   color: #ffffff;
 }
 
-/* Avatar com a Borda Roxa Redonda */
 .avatar-usuario {
   width: 40px;
   height: 40px;
@@ -162,8 +160,14 @@ body {
   background: none;
   border: none;
   color: #8f9cae;
-  font-size: 22px;
   cursor: pointer;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+.btn-lib:hover {
+  color: #ffffff;
 }
 
 .separador-sidebar {
@@ -303,6 +307,11 @@ body {
   transition: all 0.3s;
 }
 
+.card a {
+  text-decoration: none;
+  color: inherit;
+}
+
 .card:hover {
   background-color: #161633;
   border-color: #9b51e0;
@@ -338,6 +347,7 @@ body {
   padding: 0 16px;
 }
 
+/* Lado Esquerdo */
 .musica-atual {
   display: flex;
   align-items: center;
@@ -355,6 +365,8 @@ body {
 
 .musica-info h4 {
   font-size: 14px;
+  font-weight: 600;
+  margin-bottom: 2px;
 }
 
 .musica-info p {
@@ -362,57 +374,77 @@ body {
   color: #8f9cae;
 }
 
-.check-musica {
-  color: #00d2ff;
-  font-size: 16px;
-  margin-left: 10px;
+.btn-adicionar {
+  background: none;
+  border: none;
+  color: #8f9cae;
+  margin-left: 8px;
+  cursor: pointer;
+  display: flex;
+  align-items: center;
+  transition: color 0.2s, transform 0.2s;
 }
 
+.btn-adicionar:hover {
+  color: #00d2ff;
+  transform: scale(1.1);
+}
+
+/* Centro */
 .controles-player {
   display: flex;
   flex-direction: column;
   align-items: center;
   gap: 8px;
   width: 40%;
+  max-width: 600px;
 }
 
 .botoes-midia {
   display: flex;
   align-items: center;
-  gap: 24px;
+  gap: 22px;
 }
 
 .botoes-midia button {
   background: none;
   border: none;
   color: #8f9cae;
-  font-size: 14px;
   cursor: pointer;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  transition: color 0.2s, transform 0.2s;
+}
+
+.botoes-midia button:hover {
+  color: #ffffff;
 }
 
 .botoes-midia .play-principal {
   background: linear-gradient(45deg, #00d2ff, #9b51e0);
   color: #ffffff;
-  width: 36px;
-  height: 36px;
+  width: 34px;
+  height: 34px;
   border-radius: 50%;
-  display: flex;
-  align-items: center;
-  justify-content: center;
-  font-size: 14px;
+}
+
+.botoes-midia .play-principal:hover {
+  transform: scale(1.08);
 }
 
 .barra-progresso-container {
   display: flex;
   align-items: center;
-  gap: 8px;
+  gap: 10px;
   width: 100%;
 }
 
 .barra-progresso-container span {
   font-size: 11px;
   color: #8f9cae;
-  width: 35px;
+  min-width: 32px;
+  text-align: center;
 }
 
 .barra-progresso {
@@ -421,6 +453,7 @@ body {
   background-color: #232342;
   border-radius: 2px;
   cursor: pointer;
+  position: relative;
 }
 
 .progresso-atual {
@@ -429,10 +462,11 @@ body {
   border-radius: 2px;
 }
 
+/* Lado Direito */
 .controles-volume {
   display: flex;
   align-items: center;
-  gap: 16px;
+  gap: 14px;
   width: 30%;
   justify-content: flex-end;
 }
@@ -441,12 +475,19 @@ body {
   background: none;
   border: none;
   color: #8f9cae;
-  font-size: 14px;
   cursor: pointer;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  transition: color 0.2s;
+}
+
+.controles-volume button:hover {
+  color: #ffffff;
 }
 
 .barra-volume {
-  width: 100px;
+  width: 90px;
   height: 4px;
   background-color: #232342;
   border-radius: 2px;
@@ -455,6 +496,105 @@ body {
 
 .volume-atual {
   height: 100%;
-  background-color: #9b51e0;
+  background: linear-gradient(to right, #00d2ff, #9b51e0);
   border-radius: 2px;
+}/* Barra Superior / Header - Igual ao Print */
+.top-bar {
+    height: 64px;
+    background-color: var(--bg-topbar);
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    padding: 0 32px;
+    position: sticky;
+    top: 0;
+    z-index: 100;
+}
+
+.header-left, .header-right {
+    display: flex;
+    align-items: center;
+    gap: 16px;
+}
+
+/* Botão Home redondo com ícone azul */
+.nav-btn-home {
+    width: 44px;
+    height: 44px;
+    border-radius: 50%;
+    background-color: #131024;
+    border: none;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    cursor: pointer;
+}
+
+/* Caixa de pesquisa oval cinza */
+.search-box {
+    background-color: #171324;
+    border-radius: 500px;
+    height: 44px;
+    width: 380px;
+    display: flex;
+    align-items: center;
+    padding: 0 16px;
+    gap: 10px;
+}
+
+.search-box input {
+    background: transparent;
+    border: none;
+    color: #fff;
+    width: 100%;
+    outline: none;
+    font-size: 0.9rem;
+}
+
+.search-box input::placeholder {
+    color: #635f75;
+}
+
+/* Botão Premium com degradê roxo e azul */
+.btn-premium {
+    background: linear-gradient(135deg, #6c46ed, #00bfff);
+    color: #ffffff;
+    border: none;
+    border-radius: 500px;
+    padding: 10px 24px;
+    font-weight: 700;
+    font-size: 0.85rem;
+    cursor: pointer;
+}
+
+.btn-install {
+    color: #b3b3b3;
+    font-weight: 600;
+    font-size: 0.85rem;
+    cursor: pointer;
+    margin-right: 8px;
+}
+
+.btn-install:hover {
+    color: #fff;
+}
+
+/* Avatar de Perfil com borda circular roxa */
+.user-avatar-container {
+    width: 40px;
+    height: 40px;
+    border-radius: 50%;
+    border: 2px solid #6c46ed;
+    padding: 2px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    overflow: hidden;
+}
+
+.user-avatar-img {
+    width: 100%;
+    height: 100%;
+    border-radius: 50%;
+    object-fit: cover;
 }

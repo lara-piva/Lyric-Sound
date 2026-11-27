@@ -8,7 +8,7 @@ document.addEventListener("DOMContentLoaded", function () {
             artists: "The Weeknd, JENNIE, Lily-Rose Depp", 
             plays: "2.939.114.234", 
             duration: "4:04",
-            img: "OneoftheGirls.png"
+            img: "images/OneoftheGirls.png"
         },
         { 
             id: 2, 
@@ -16,7 +16,7 @@ document.addEventListener("DOMContentLoaded", function () {
             artists: "The Weeknd, Daft Punk", 
             plays: "4.847.128.296", 
             duration: "3:50",
-            img: "Starboy.png"
+            img: "images/Starboy.png"
         },
         { 
             id: 3, 
@@ -24,7 +24,7 @@ document.addEventListener("DOMContentLoaded", function () {
             artists: "The Weeknd", 
             plays: "5.665.446.760", 
             duration: "3:20",
-            img: "Starboy.png"
+            img: "images/Starboy.png"
         }
     ];
 
@@ -61,43 +61,43 @@ document.addEventListener("DOMContentLoaded", function () {
             titulo: "After Hours",
             ano: "2020",
             tipo: "Álbum",
-            img: "Blinding.png"
+            img: "images/Blinding.png"
         },
         {
             titulo: "Starboy",
             ano: "2016",
             tipo: "Álbum",
-            img: "Starboy.png"
+            img: "images/Starboy.png"
         },
         {
             titulo: "Hurry Up Tomorrow",
             ano: "2025",
             tipo: "Álbum",
-            img: "Hurry.png"
+            img: "images/Hurry.png"
         },
         {
             titulo: "Beauty Behind The Madness",
             ano: "2015",
             tipo: "Álbum",
-            img: "Beauty.png"
+            img: "images/Beauty.png"
         },
         {
             titulo: "The Idol Episode 4 (Music from the HBO...",
             ano: "2023",
             tipo: "Single",
-            img: "OneoftheGirls.png"
+            img: "images/OneoftheGirls.png"
         },
         {
             titulo: "House Of Balloons (Original)",
             ano: "2011",
             tipo: "Álbum",
-            img: "House.png"
+            img: "images/House.png"
         },
         {
             titulo: "Dawn FM",
             ano: "2022",
             tipo: "Álbum",
-            img: "Dawn.png"
+            img: "images/Dawn.png"
         }
     ];
 
